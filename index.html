@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<!-- Character set and responsive viewport. Every page should have these two lines. -->
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+	<!-- Page description for search engines (optional but good practice) -->
+	<meta name="description" content="CodeBridge Africa starter template for an author / personal portfolio website.">
+
+	<!-- Our two stylesheets:
+	     1) slick.css     -> styles required by the "Slick" slider plugin (third-party library, don't edit)
+	     2) style.css      -> our own custom styles for this page (safe to edit) -->
+	<link rel="stylesheet" href="css/style.css">
+	<link rel="stylesheet" href="css/slick.css">
+
+	<!-- Text shown in the browser tab -->
+	<title>CodeBridge Africa | Author Website Template</title>
+</head>
+<body>
+
+	<!-- ============================================================
+	     NAVIGATION BAR
+	     Sits on top of the page. Contains the logo and the menu links.
+	     On small screens the menu links are hidden behind a "burger"
+	     icon (the three little bars) that the visitor can tap to open
+	     a full-screen menu.
+	     ============================================================ -->
+	<nav class="site-navigation">
+		<div class="site-navigation-inner site-container">
+
+			<!-- Replace this image with your own logo -->
+			<img src="./images/booknook.png" alt="CodeBridge Africa logo" height="80" weight="80" class="logo">
+
+			<!-- Main menu links. Replace "#" with real page links,
+			     e.g. href="about.html" -->
+			<div class="main-navigation">
+				<ul class="main-navigation__ul">
+					<li><a href="#">Homepage</a></li>
+					<li><a href="#">Page 1</a></li>
+					<li><a href="#">Page 2</a></li>
+					<li><a href="#">Page 3</a></li>
+					<li><a href="#">Page 4</a></li>
+				</ul>
+			</div>
+
+			<!-- The "burger" icon (three bars). Clicking it runs the
+			     myFunction() below, which toggles the .change class.
+			     The CSS in style.css uses that class to animate the
+			     bars into an "X" shape and reveal the menu. -->
+			<div id="myBtn" class="burger-container" onclick="myFunction(this)">
+				<div class="bar1"></div>
+				<div class="bar2"></div>
+				<div class="bar3"></div>
+			</div>
+			<script>
+				// Runs every time the burger icon is clicked.
+				// "x" is the element that was clicked (the burger div itself).
+				// classList.toggle() adds the class if it's missing, or
+				// removes it if it's already there — this is what makes
+				// the icon (and menu) flip open/closed on each click.
+				function myFunction(x) {
+					x.classList.toggle("change");
+				}
+			</script>
+
+		</div>
+	</nav>
+	<!-- Navigation end -->
+
+	<!-- ============================================================
+	     TOP BANNER (HERO SECTION)
+	     The big introductory area visitors see first: a photo on one
+	     side and a short greeting/name on the other.
+	     ============================================================ -->
+	<section class="fh5co-top-banner">
+		<div class="top-banner__inner site-container">
+
+			<!-- Replace with a photo of the author -->
+			<div class="top-banner__image">
+				<img src="./images/MOG.jpg" alt="Author photo">
+			</div>
+
+			<div class="top-banner__text">
+				<div class="top-banner__text-up">
+					<span class="brand-span">Hello! I'm</span>
+					<!-- Replace "First Name" with the author's first name -->
+					<h2 class="top-banner__h2">Jason</h2>
+				</div>
+				<div class="top-banner__text-down">
+					<!-- Replace "Last Name" with the author's last name -->
+					<h2 class="top-banner__h2">Nartey</h2>
+					<span class="brand-span">Author, Writer, Traveler</span>
+				</div>
+				<!-- Replace this with a short, catchy tagline -->
+				<p>Learning. Building. Becoming</p>
+				<a href="#" class="brand-button">Read bio > </a>
+			</div>
+		</div>
+	</section>
+	<!-- Top banner end -->
+
+	<!-- ============================================================
+	     ABOUT ME
+	     Author photo + short intro card on the left, longer biography
+	     text in a slider (carousel) on the right.
+	     ============================================================ -->
+	<section class="fh5co-about-me">
+		<div class="about-me-inner site-container">
+
+			<!-- Small card: photo + one-line summary -->
+			<article class="portfolio-wrapper">
+				<div class="portfolio__img">
+					<img src="./images/mog2.jpg" class="about-me__profile" alt="Author profile picture">
+				</div>
+				<div class="portfolio__bottom">
+					<div class="portfolio__name">
+						<!-- The big letter is just the first letter of the name, styled larger -->
+						<span>J</span>
+						<h2 class="universal-h2">ason Nartey</h2>
+					</div>
+					<p>Curious mind. Relentless growth.</p>
+				</div>
+			</article>
+
+			<!-- Longer biography text. Uses the Slick slider plugin
+			     (see js/main.js) so visitors can page through multiple
+			     "slides" of biography text if you have more than one. -->
+			<div class="about-me__text">
+				<div class="about-me-slider">
+					<div class="about-me-single-slide">
+						<h2 class="universal-h2 universal-h2-bckg">About me</h2>
+						<p><span>J</span> ason Nartey, a passionate learner with a growing interest in Computer Science and Data Science. I enjoy exploring technology, building new skills, and challenging myself to become better every day. I’m driven by curiosity, discipline, and the goal of creating meaningful impact through what I learn and build.
+</p>
+						<h4>Author</h4>
+						<p class="p-white">See me</p>
+					</div>
+					
+				</div>
+			</div>
+		</div>
+		<!-- Decorative background image behind the slider -->
+		<div class="about-me-bckg"></div>
+	</section>
+	<!-- About me end -->
+
+	<!-- ============================================================
+	     BOOKS / PRODUCTS
+	     A grid of book covers with title, price, and star rating.
+	     Duplicate the ".single-book" block to add more books.
+	     ============================================================ -->
+	
+
+	<!-- ============================================================
+	     COUNTER / STATS STRIP
+	     Numbers that animate upward (counting from 0) once the
+	     visitor scrolls this section into view. The animation logic
+	     lives in js/main.js and reads the "data-count" attribute
+	     below as the target number for each stat.
+	     ============================================================ -->
+	
+		
+
+			<!-- "data-count" is the number the counter animates up to.
+			     Change it to whatever real figure you want to display. -->
+			
+	<!-- Counter end -->
+
+	<!-- ============================================================
+	     BLOG
+	     A slider of blog post previews (image, title, date, excerpt).
+	     Duplicate a ".single-blog" block to add more posts.
+	     ============================================================ -->
+	<section class="fh5co-blog">
+		<div class="site-container">
+			<h2 class="universal-h2 universal-h2-bckg">My Blog</h2>
+			<div class="blog-slider blog-inner">
+
+				<div class="single-blog">
+					<div class="single-blog__img">
+						<img src="./images/blog1.jpg" alt="Blog post image">
+					</div>
+					<div class="single-blog__text">
+						<h4>Small Changes, Big Results: Lessons From Atomic Habits</h4>
+						<span>July 26,2026</span>
+						<p>Atomic Habits by James Clear explores how small, consistent improvements can create remarkable results over time. The book explains how our daily habits shape our identity, success, and personal growth. In this blog, I share key lessons about building better habits, staying disciplined, and using small actions to become a better version of myself.</p>
+					</div>
+				</div>
+
+				<div class="single-blog">
+					<div class="single-blog__img">
+						<img src="./images/blog2.jpg" alt="Blog post image">
+					</div>
+					<div class="single-blog__text">
+						<h4>TKAM</h4>
+						<span>July 24,2025</span>
+						<p>To Kill a Mockingbird by Harper Lee explores themes of empathy, courage, and understanding people beyond first impressions. In this blog, I reflect on how the book teaches the importance of seeing the world from different perspectives and treating others with fairness and compassion.</p>
+				</div>
+
+				
+					
+				</div>
+
+			</div>
+		</div>
+	</section>
+	<!-- Blog end -->
+
+	<!-- ============================================================
+	     TESTIMONIALS / QUOTES
+	     A slider of reader quotes. Duplicate a slide (the inner <div>)
+	     to add more testimonials.
+	     ============================================================ -->
+	<section class="fh5co-quotes">
+		<div class="site-container">
+			<div class="about-me-slider">
+				<div>
+					<h2 class="universal-h2 universal-h2-bckg">What People Are Saying</h2>
+					<p>"This website is a great space for book lovers and anyone looking to learn and grow. The book recommendations are thoughtful, the reviews are insightful, and it makes discovering new ideas simple and enjoyable. A perfect place for anyone who believes in the power of reading"</p>
+					<img src="./images/quotes.svg" alt="Quote mark icon">
+					<h4>James Sen</h4>
+					<p>Reader</p>
+				</div>
+				
+			</div>
+		</div>
+	</section>
+	<!-- Quotes end -->
+
+	<!-- ============================================================
+	     SOCIAL LINKS STRIP
+	     Row of social icons. Replace "#" with real profile URLs.
+	     ============================================================ -->
+	<section class="fh5co-social">
+		<div class="site-container">
+			<div class="social">
+				<h5>Follow me!!</h5>
+				<div class="social-icons">
+					<a href="#" target="_blank"><img src="./images/social-twitter.png" alt="Twitter icon"></a>
+					<a href="#" target="_blank"><img src="./images/social-pinterest.png" alt="Pinterest icon"></a>
+					<a href="#" target="_blank"><img src="./images/social-youtube.png" alt="YouTube icon"></a>
+					<a href="#" target="_blank"><img src="./images/social-twitter.png" alt="Twitter icon"></a>
+				</div>
+				<h5>Share it!</h5>
+			</div>
+		</div>
+	</section>
+	<!-- Social end -->
+
+	<!-- ============================================================
+	     FOOTER
+	     Contact details, a contact form, and the site's copyright line.
+	     ============================================================ -->
+	<footer class="site-footer">
+		<div class="site-container">
+			<div class="footer-inner">
+
+				<div class="footer-info">
+					<div class="footer-info__left">
+						<img src="./images/grad.jpg" alt="Author image" class="grad" height="130" width="110">
+						<p>Read more about me</p>
+					</div>
+					<div class="footer-info__right">
+						<h5>Get In Touch</h5>
+						<!-- Replace with a real phone number and email -->
+						<p class="footer-phone">Phone: +012 345 6789</p>
+						<p>Email: narteycrymsn@gmail.com</p>
+						<div class="social-icons">
+							<a href="#" target="_blank"><img src="./images/social-twitter.png" alt="Twitter icon"></a>
+							<a href="#" target="_blank"><img src="./images/social-pinterest.png" alt="Pinterest icon"></a>
+							<a href="#" target="_blank"><img src="./images/social-youtube.png" alt="YouTube icon"></a>
+							<a href="#" target="_blank"><img src="./images/social-twitter.png" alt="Twitter icon"></a>
+						</div>
+					</div>
+				</div>
+
+				<!-- Plain HTML contact form. Note: this form has no
+				     "action" attribute, so submitting it won't actually
+				     send anything yet — you'll need to connect it to a
+				     backend, form service, or serverless function. -->
+				<div class="footer-contact-form">
+					<h5>Contact Form</h5>
+					<form class="contact-form">
+						<div class="contact-form__input">
+							<input type="text" name="name" placeholder="Name">
+							<input type="email" name="email" placeholder="Email">
+						</div>
+						<textarea></textarea>
+						<input type="submit" name="submit" value="Submit" class="submit-button">
+					</form>
+				</div>
+			</div>
+		</div>
+
+		<!-- Bottom copyright bar -->
+		
+	</footer>
+	<!-- Footer end -->
+
+	<!-- ============================================================
+	     SCRIPTS
+	     Order matters here:
+	     1) jquery.min.js -> jQuery library, required by slick.min.js
+	                         and by our own main.js (both use the $ function)
+	     2) slick.min.js  -> the "Slick" slider/carousel plugin
+	     3) main.js       -> our own code that wires everything together
+	                         (menu toggle, sliders, scroll counter)
+	     Scripts are placed at the bottom of <body> so the page's HTML
+	     and images can start loading first, without waiting on these
+	     files to download.
+	     ============================================================ -->
+	<script src="js/jquery.min.js"></script>
+	<script src="js/slick.min.js"></script>
+	<script src="js/main.js"></script>
+
+</body>
+</html>
